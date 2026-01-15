@@ -1,0 +1,5 @@
+git checkout -b fix/server-js
+# Replace server.js with the contents above (e.g. in your editor)
+git add server.js
+git commit -m "Fix server.js: remove duplicate route, add validation and error handling, use PORT env"
+git push -u origin fix/server-js
